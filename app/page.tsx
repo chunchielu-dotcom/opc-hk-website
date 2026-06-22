@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ServiceCard } from "@/components/service-card";
 import { SectionHeader } from "@/components/section-header";
 
@@ -40,6 +41,9 @@ export default function HomePage() {
             </div>
           </div>
           <div className="hero-panel">
+            <div className="hero-visual">
+              <Image src="/images/hero-hongkong-ai.png" alt="香港国际 AI 生态主视觉" width={760} height={520} priority />
+            </div>
             <div className="metric">
               <strong>4</strong>
               <span>学校课程、教师科研、企业赋能、OPC 生态四条服务路径。</span>
@@ -56,12 +60,25 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="brand-strip" aria-label="合作与支持机构">
+        <div className="brand-strip-inner">
+          <span>合作与支持机构</span>
+          <Image src="/images/gba-opc-logo.png" alt="GBA OPC 联盟" width={72} height={72} />
+          <Image src="/images/hktech-logo.png" alt="香港科创协会及香港广州创新及科技协会" width={240} height={80} />
+        </div>
+      </section>
+
       <section className="section">
         <SectionHeader
           eyebrow="核心服务"
           title="把项目资料转化为清晰的合作路径"
           text="网站首版围绕不同受众的真实需求组织内容，让学校、企业、创业者和合作机构快速找到下一步。"
         />
+        <div className="feature-images">
+          <Image src="/images/ai-courses-hongkong.png" alt="香港 AI 课程与未来教育视觉" width={900} height={560} />
+          <Image src="/images/enterprise-ai-hongkong.png" alt="香港企业 AI 赋能视觉" width={900} height={560} />
+          <Image src="/images/opc-ecosystem-gba.png" alt="香港与大湾区 OPC 生态视觉" width={900} height={560} />
+        </div>
         <div className="grid cols-4">
           {serviceCards.map((card) => (
             <ServiceCard key={card.title} {...card} />

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import "./globals.css";
 
@@ -23,7 +24,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="site-header">
           <div className="header-inner">
             <Link className="brand" href="/">
-              <span className="brand-mark">OPC</span>
+              <span className="brand-logo">
+                <Image src="/images/gba-opc-logo.png" alt="GBA OPC 联盟" width={46} height={46} priority />
+              </span>
               <span>
                 GBA OPC Alliance
                 <small>Hong Kong AI Empowerment</small>
@@ -59,6 +62,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <p>电话：待补充</p>
               <p>邮箱：contact@example.com</p>
               <p>香港运营中心：观塘 T-club，详细地址待补充</p>
+            </div>
+            <div>
+              <h3>合作与支持机构</h3>
+              <div className="footer-logos">
+                <Image src="/images/gba-opc-logo.png" alt="GBA OPC 联盟" width={58} height={58} />
+                <Image src="/images/hktech-logo.png" alt="香港科创协会及香港广州创新及科技协会" width={180} height={60} />
+              </div>
             </div>
           </div>
         </footer>

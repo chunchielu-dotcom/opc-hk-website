@@ -77,15 +77,23 @@ textarea {
   letter-spacing: 0;
 }
 
-.brand-mark {
+.brand-logo {
   display: grid;
-  width: 42px;
-  height: 42px;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
   place-items: center;
-  color: var(--white);
-  background: linear-gradient(145deg, var(--ink), var(--blue));
-  border-radius: 8px;
-  box-shadow: var(--shadow);
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid rgba(217, 228, 239, 0.9);
+  border-radius: 14px;
+  box-shadow: 0 14px 38px rgba(11, 37, 69, 0.12);
+}
+
+.brand-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
 }
 
 .brand small {
@@ -145,8 +153,9 @@ textarea {
   overflow: hidden;
   border-bottom: 1px solid var(--line);
   background:
-    linear-gradient(100deg, rgba(11, 37, 69, 0.96), rgba(18, 77, 130, 0.88)),
-    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80");
+    radial-gradient(circle at 74% 18%, rgba(0, 164, 200, 0.34), transparent 32%),
+    linear-gradient(100deg, rgba(5, 19, 39, 0.98), rgba(18, 77, 130, 0.86)),
+    url("/images/hero-hongkong-ai.png");
   background-position: center;
   background-size: cover;
   color: var(--white);
@@ -209,9 +218,24 @@ textarea {
 .hero-panel {
   border: 1px solid rgba(255, 255, 255, 0.2);
   background: rgba(255, 255, 255, 0.12);
-  border-radius: 8px;
+  border-radius: 22px;
   padding: 26px;
   backdrop-filter: blur(16px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.hero-visual {
+  overflow: hidden;
+  margin-bottom: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 18px;
+}
+
+.hero-visual img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
 }
 
 .metric {
@@ -238,6 +262,60 @@ textarea {
 
 .section {
   padding: 78px 0;
+}
+
+.brand-strip {
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(16px);
+}
+
+.brand-strip-inner {
+  display: flex;
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 22px 0;
+}
+
+.brand-strip-inner span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.brand-strip-inner img {
+  height: auto;
+  max-height: 58px;
+  object-fit: contain;
+}
+
+.feature-images {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr 0.9fr;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.feature-images img,
+.page-hero-image img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.feature-images img {
+  height: 260px;
+  border: 1px solid rgba(217, 228, 239, 0.9);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.feature-images img:first-child {
+  height: 320px;
 }
 
 .section.tight {
@@ -283,7 +361,7 @@ textarea {
   min-height: 100%;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.84);
-  border-radius: 8px;
+  border-radius: 18px;
   padding: 24px;
   box-shadow: 0 12px 32px rgba(11, 37, 69, 0.06);
 }
@@ -319,7 +397,10 @@ textarea {
 }
 
 .page-hero {
-  background: linear-gradient(125deg, var(--ink), var(--blue-deep));
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 82% 8%, rgba(0, 164, 200, 0.34), transparent 28%),
+    linear-gradient(125deg, #06172e, var(--blue-deep));
   color: var(--white);
 }
 
@@ -327,11 +408,73 @@ textarea {
   padding: 74px 0 64px;
 }
 
+.page-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 0.8fr);
+  align-items: center;
+  gap: 42px;
+}
+
 .page-hero p {
   max-width: 860px;
   color: rgba(255, 255, 255, 0.82);
   font-size: 18px;
   line-height: 1.8;
+}
+
+.page-hero-image {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+}
+
+.page-hero-image img {
+  height: 360px;
+}
+
+.logo-wall {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.75fr) minmax(320px, 1.25fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.logo-card {
+  display: flex;
+  min-height: 190px;
+  align-items: center;
+  gap: 22px;
+  border: 1px solid rgba(217, 228, 239, 0.95);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(244, 248, 251, 0.88)),
+    var(--white);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: var(--shadow);
+}
+
+.logo-card img {
+  flex: 0 0 auto;
+  max-width: 42%;
+  height: auto;
+  object-fit: contain;
+}
+
+.logo-card.wide img {
+  max-width: 50%;
+}
+
+.logo-card h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.logo-card p {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.7;
 }
 
 .timeline {
@@ -430,7 +573,7 @@ textarea {
 
 .footer-inner {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr 0.8fr;
+  grid-template-columns: 1.2fr 0.75fr 0.85fr 0.9fr;
   gap: 30px;
   padding: 48px 0;
 }
@@ -439,6 +582,20 @@ textarea {
 .footer-inner a {
   color: rgba(255, 255, 255, 0.74);
   line-height: 1.8;
+}
+
+.footer-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-logos img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
 }
 
 .admin-shell {
@@ -487,6 +644,9 @@ textarea {
   }
 
   .hero-inner,
+  .page-hero-inner,
+  .feature-images,
+  .logo-wall,
   .form-shell,
   .footer-inner,
   .grid.cols-2,
@@ -497,6 +657,16 @@ textarea {
 
   .hero-inner {
     min-height: auto;
+  }
+
+  .feature-images img,
+  .feature-images img:first-child,
+  .page-hero-image img {
+    height: 280px;
+  }
+
+  .brand-strip-inner {
+    flex-wrap: wrap;
   }
 }
 
@@ -520,5 +690,31 @@ textarea {
   .card,
   .hero-panel {
     padding: 19px;
+  }
+
+  .brand {
+    align-items: flex-start;
+  }
+
+  .brand-logo {
+    width: 44px;
+    height: 44px;
+  }
+
+  .hero-visual img,
+  .feature-images img,
+  .feature-images img:first-child,
+  .page-hero-image img {
+    height: 220px;
+  }
+
+  .logo-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .logo-card img,
+  .logo-card.wide img {
+    max-width: 100%;
   }
 }

@@ -16,6 +16,8 @@ export default function EcosystemPage() {
         eyebrow="OPC Ecosystem"
         title="AI OPC 创业生态"
         text="通过培训、技术赋能、订单对接和生态协同，帮助个体从学习成长走向商业变现。"
+        image="/images/opc-ecosystem-gba.png"
+        imageAlt="香港与大湾区 OPC 生态视觉"
       />
       <section className="section">
         <SectionHeader

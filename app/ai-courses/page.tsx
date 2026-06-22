@@ -16,6 +16,8 @@ export default function AiCoursesPage() {
         eyebrow="AI Courses"
         title="香港中小学生 AI 课程"
         text="课程定位为素质教育赛道，不是简单教 AI 工具，而是培养学生用 AI 思维解决真实问题。"
+        image="/images/ai-courses-hongkong.png"
+        imageAlt="香港现代校园 AI 课程视觉"
       />
       <section className="section">
         <SectionHeader

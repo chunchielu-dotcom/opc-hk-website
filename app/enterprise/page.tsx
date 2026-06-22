@@ -9,6 +9,8 @@ export default function EnterprisePage() {
         eyebrow="Enterprise AI"
         title="HK OPC 港企 AI 超级个体赋能"
         text="面向香港中小企业主、初创团队、自由职业者、跨境创业者及转型期职场人，提供商业 AI 能力建设和资源对接。"
+        image="/images/enterprise-ai-hongkong.png"
+        imageAlt="香港企业 AI 赋能视觉"
       />
       <section className="section">
         <SectionHeader

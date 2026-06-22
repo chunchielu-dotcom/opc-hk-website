@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { PageHero } from "@/components/page-hero";
 import { SectionHeader } from "@/components/section-header";
 
@@ -18,9 +19,27 @@ export default function PartnersPage() {
         eyebrow="Partners"
         title="合作伙伴"
         text="网站通过合作伙伴页面增强可信度，并承接学校、企业、机构、媒体和生态资源合作。"
+        image="/images/opc-ecosystem-gba.png"
+        imageAlt="香港与大湾区合作生态视觉"
       />
       <section className="section">
-        <SectionHeader eyebrow="合作生态" title="背书、认证、渠道、场地和学术资源" text="首版先展示合作类型和资源方向，具体 Logo 与真实名称可在项目方确认后补充。" />
+        <SectionHeader eyebrow="合作生态" title="背书、认证、渠道、场地和学术资源" text="首版重点展示已提供的机构标识与合作方向，强化香港本地资源和大湾区生态连接。" />
+        <div className="logo-wall">
+          <article className="logo-card">
+            <Image src="/images/gba-opc-logo.png" alt="GBA OPC 联盟" width={120} height={120} />
+            <div>
+              <h3>GBA OPC 联盟</h3>
+              <p>面向大湾区 AI 教育、企业赋能与 OPC 创业生态的项目发起和运营主体。</p>
+            </div>
+          </article>
+          <article className="logo-card wide">
+            <Image src="/images/hktech-logo.png" alt="香港科创协会及香港广州创新及科技协会" width={260} height={86} />
+            <div>
+              <h3>香港科创协会 / 香港广州创新及科技协会</h3>
+              <p>连接香港科创、教育、产业与跨境创新资源，为项目提供本地化合作背书。</p>
+            </div>
+          </article>
+        </div>
         <div className="grid cols-3">
           {partners.map(([title, text]) => (
             <article className="card" key={title}>
