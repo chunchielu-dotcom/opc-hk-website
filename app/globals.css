@@ -1,17 +1,18 @@
 :root {
   --ink: #0b2545;
   --ink-soft: #29435f;
-  --blue: #1f6fb2;
-  --blue-deep: #124d82;
-  --cyan: #00a4c8;
+  --blue: #1f72ff;
+  --blue-deep: #1554b7;
+  --cyan: #20c7e8;
+  --gold: #f4b94f;
   --line: #d9e4ef;
-  --panel: #f4f8fb;
-  --panel-strong: #e8f0f7;
+  --panel: #f7fbff;
+  --panel-strong: #eef6ff;
   --white: #ffffff;
   --muted: #63758a;
   --success: #0d7a5f;
   --danger: #a33a3a;
-  --shadow: 0 18px 55px rgba(11, 37, 69, 0.1);
+  --shadow: 0 24px 70px rgba(31, 114, 255, 0.11);
 }
 
 * {
@@ -26,8 +27,10 @@ body {
   margin: 0;
   color: var(--ink);
   background:
-    linear-gradient(135deg, rgba(232, 240, 247, 0.75), rgba(255, 255, 255, 0.9) 34%),
-    repeating-linear-gradient(90deg, rgba(31, 111, 178, 0.045) 0 1px, transparent 1px 72px),
+    radial-gradient(circle at 10% 0%, rgba(32, 199, 232, 0.18), transparent 30%),
+    radial-gradient(circle at 88% 12%, rgba(244, 185, 79, 0.16), transparent 24%),
+    linear-gradient(135deg, rgba(247, 251, 255, 0.92), rgba(255, 255, 255, 0.96) 42%),
+    repeating-linear-gradient(90deg, rgba(31, 114, 255, 0.035) 0 1px, transparent 1px 82px),
     #ffffff;
   font-family: "Microsoft YaHei", "Noto Sans SC", "PingFang SC", sans-serif;
 }
@@ -131,15 +134,18 @@ textarea {
   padding: 0 18px;
   border: 0;
   color: var(--white);
-  background: var(--blue);
-  border-radius: 8px;
+  background: linear-gradient(135deg, var(--blue), var(--cyan));
+  border-radius: 999px;
   cursor: pointer;
   font-weight: 700;
+  box-shadow: 0 12px 32px rgba(31, 114, 255, 0.2);
 }
 
 .button.secondary {
-  color: var(--ink);
-  background: var(--panel-strong);
+  color: var(--blue-deep);
+  background: var(--white);
+  border: 1px solid rgba(31, 114, 255, 0.18);
+  box-shadow: 0 10px 28px rgba(11, 37, 69, 0.07);
 }
 
 .button.ghost {
@@ -153,12 +159,12 @@ textarea {
   overflow: hidden;
   border-bottom: 1px solid var(--line);
   background:
-    radial-gradient(circle at 74% 18%, rgba(0, 164, 200, 0.34), transparent 32%),
-    linear-gradient(100deg, rgba(5, 19, 39, 0.98), rgba(18, 77, 130, 0.86)),
+    radial-gradient(circle at 74% 14%, rgba(32, 199, 232, 0.28), transparent 30%),
+    linear-gradient(100deg, rgba(255, 255, 255, 0.98), rgba(239, 248, 255, 0.82)),
     url("/images/hero-hongkong-ai.png");
   background-position: center;
   background-size: cover;
-  color: var(--white);
+  color: var(--ink);
 }
 
 .hero-inner {
@@ -175,7 +181,7 @@ textarea {
   width: fit-content;
   align-items: center;
   gap: 8px;
-  color: #b7ecff;
+  color: var(--blue-deep);
   font-size: 14px;
   font-weight: 800;
 }
@@ -197,7 +203,7 @@ textarea {
 
 .hero p {
   max-width: 760px;
-  color: rgba(255, 255, 255, 0.86);
+  color: var(--ink-soft);
   font-size: 20px;
   line-height: 1.75;
 }
@@ -210,24 +216,24 @@ textarea {
 }
 
 .hero-actions .button.secondary {
-  background: rgba(255, 255, 255, 0.16);
-  color: var(--white);
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--blue-deep);
+  border: 1px solid rgba(31, 114, 255, 0.2);
 }
 
 .hero-panel {
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(217, 228, 239, 0.92);
+  background: rgba(255, 255, 255, 0.78);
   border-radius: 22px;
   padding: 26px;
   backdrop-filter: blur(16px);
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 30px 80px rgba(31, 114, 255, 0.16);
 }
 
 .hero-visual {
   overflow: hidden;
   margin-bottom: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(217, 228, 239, 0.95);
   border-radius: 18px;
 }
 
@@ -243,7 +249,7 @@ textarea {
   grid-template-columns: 92px 1fr;
   gap: 14px;
   padding: 18px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  border-bottom: 1px solid rgba(217, 228, 239, 0.82);
 }
 
 .metric:last-child {
@@ -256,7 +262,7 @@ textarea {
 }
 
 .metric span {
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--ink-soft);
   line-height: 1.55;
 }
 
@@ -266,7 +272,7 @@ textarea {
 
 .brand-strip {
   border-bottom: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.86);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(16px);
 }
 
@@ -311,7 +317,7 @@ textarea {
   height: 260px;
   border: 1px solid rgba(217, 228, 239, 0.9);
   border-radius: 22px;
-  box-shadow: var(--shadow);
+  box-shadow: 0 18px 54px rgba(31, 114, 255, 0.12);
 }
 
 .feature-images img:first-child {
@@ -360,10 +366,12 @@ textarea {
 .card {
   min-height: 100%;
   border: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.84);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(247, 251, 255, 0.9)),
+    var(--white);
   border-radius: 18px;
   padding: 24px;
-  box-shadow: 0 12px 32px rgba(11, 37, 69, 0.06);
+  box-shadow: 0 16px 42px rgba(31, 114, 255, 0.08);
 }
 
 .card h3 {
@@ -391,7 +399,9 @@ textarea {
 }
 
 .band {
-  background: linear-gradient(180deg, rgba(232, 240, 247, 0.85), rgba(244, 248, 251, 0.55));
+  background:
+    radial-gradient(circle at 16% 18%, rgba(32, 199, 232, 0.12), transparent 28%),
+    linear-gradient(180deg, rgba(247, 251, 255, 0.98), rgba(255, 255, 255, 0.78));
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -399,9 +409,10 @@ textarea {
 .page-hero {
   overflow: hidden;
   background:
-    radial-gradient(circle at 82% 8%, rgba(0, 164, 200, 0.34), transparent 28%),
-    linear-gradient(125deg, #06172e, var(--blue-deep));
-  color: var(--white);
+    radial-gradient(circle at 82% 8%, rgba(32, 199, 232, 0.18), transparent 28%),
+    radial-gradient(circle at 8% 12%, rgba(244, 185, 79, 0.13), transparent 25%),
+    linear-gradient(125deg, rgba(255, 255, 255, 0.98), rgba(239, 248, 255, 0.9));
+  color: var(--ink);
 }
 
 .page-hero .section {
@@ -417,17 +428,17 @@ textarea {
 
 .page-hero p {
   max-width: 860px;
-  color: rgba(255, 255, 255, 0.82);
+  color: var(--ink-soft);
   font-size: 18px;
   line-height: 1.8;
 }
 
 .page-hero-image {
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(217, 228, 239, 0.95);
+  background: rgba(255, 255, 255, 0.82);
   border-radius: 24px;
-  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+  box-shadow: 0 26px 74px rgba(31, 114, 255, 0.15);
 }
 
 .page-hero-image img {
